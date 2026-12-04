@@ -21,15 +21,12 @@
         <nav class="nav-links" aria-label="Navegación principal">
           <a id="nav-junta" href="#junta">Junta directiva</a>
           <a id="nav-docs" href="#documentos">Documentos</a>
-          <a class="button" id="nav-join" href="#afiliacion">Afíliate</a>
         </nav>
-        <a class="button mobile-cta" id="nav-join-mobile" href="#afiliacion">Afíliate</a>
         <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menú</button>
       </div>
       <nav class="mobile-nav wrap" id="mobile-nav" aria-label="Navegación móvil">
         <a href="#junta">Junta directiva</a>
         <a href="#documentos">Documentos</a>
-        <a href="#afiliacion">Afiliación</a>
       </nav>
     </header>
 
@@ -46,9 +43,6 @@
     <source media="(max-width: 640px)" srcset="assets/hero-gracias-mobile-2026.webp" type="image/webp">
     <img src="assets/hero-gracias-2026.webp" alt="Belén navideño con el mensaje: ¡Gracias por tu apoyo! Feliz Navidad" fetchpriority="high">
   </picture>
-          </div>
-          <div class="hero-actions">
-            <a class="button" id="hero-join" href="#afiliacion">Afíliate ya <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
@@ -116,35 +110,6 @@
           </div>
         </div>
       </section>
-
-      <section class="join" id="afiliacion">
-        <div class="wrap">
-          <div class="join-grid">
-            <div class="join-copy">
-              <span class="section-kicker">Súmate a SATCAS IRTP</span>
-              <h2>Afíliate. En la unidad está nuestra fortaleza.</h2>
-              <p>Completa tus datos para iniciar tu afiliación y ser parte de una organización que trabaja en unidad.</p>
-              <div class="join-note"><span aria-hidden="true">✳</span><span>Completa los datos requeridos</span></div>
-            </div>
-            <div class="join-form">
-              <h3 class="form-heading">Formulario de afiliación</h3>
-              <form id="join-form" novalidate>
-                <div class="form-grid">
-                  <div class="field full"><label for="nombre">Nombre completo</label><input id="nombre" name="nombre" type="text" placeholder="Escribe tus nombres y apellidos" autocomplete="name" required></div>
-                  <div class="field"><label for="dni">DNI</label><input id="dni" name="dni" type="text" inputmode="numeric" autocomplete="off" placeholder="8 dígitos" maxlength="8" pattern="[0-9]{8}" aria-describedby="dni-error" required><span class="field-error" id="dni-error" hidden>Ingresa los 8 dígitos de tu DNI.</span></div>
-                  <div class="field"><label for="telefono">Teléfono</label><input id="telefono" name="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="Tu número de contacto" aria-describedby="telefono-error" required><span class="field-error" id="telefono-error" hidden>Ingresa un teléfono válido con 9 a 15 dígitos.</span></div>
-                  <div class="field"><label for="area">Área</label><input id="area" name="area" type="text" placeholder="Tu área de trabajo" required></div>
-                  <div class="field"><label for="correo">Correo <span class="optional">(opcional)</span></label><input id="correo" name="correo" type="email" placeholder="nombre@correo.com" autocomplete="email"></div>
-                </div>
-                <div class="form-trap" aria-hidden="true"><label for="website">Deja este campo vacío</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-                <div class="form-bottom"><p class="privacy">Usaremos estos datos para contactar contigo sobre tu solicitud de afiliación.</p><button class="button" id="submit-afiliacion" type="submit">Enviar solicitud <span aria-hidden="true">↗</span></button></div>
-                <p class="send-status" id="send-status" role="status" aria-live="polite" hidden></p>
-                <div class="success-toast" id="success-toast" role="status" aria-live="polite" hidden><span class="success-dot"></span><span><strong>¡Gracias por afiliarte!</strong> Tu solicitud se envió correctamente.</span></div>
-              </form>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer class="footer">
@@ -155,7 +120,7 @@
             <p>Sindicato Autónomo de Trabajadores de Contrato Administrativo de Servicios del Instituto Nacional de Radio y Televisión del Perú.</p>
           </div>
           <div class="footer-links">
-            <div><h3>Explora</h3><a id="footer-junta" href="#junta">Junta directiva</a><a id="footer-docs" href="#documentos">Documentos</a><a id="footer-join" href="#afiliacion">Afíliate</a></div>
+            <div><h3>Explora</h3><a id="footer-junta" href="#junta">Junta directiva</a><a id="footer-docs" href="#documentos">Documentos</a></div>
             <div><h3>Contacto</h3><a id="footer-email" href="mailto:satcasirtp@gmail.com">satcasirtp@gmail.com</a><a id="footer-estatuto" href="#estatuto">Estatuto 2026</a><a id="footer-reglamento" href="#reglamento">Reglamento IRTP</a></div>
             <div><h3>Redes sociales</h3><span>Próximamente</span></div>
           </div>
@@ -165,7 +130,6 @@
     </footer>
   </div>
   <script src="js/navegacion.js" defer></script>
-  <script src="js/formulario.js" defer></script>
 </body>
 </html>
 
