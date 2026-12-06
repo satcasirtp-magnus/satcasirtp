@@ -55,7 +55,8 @@
               <h2 class="section-title" id="winners-title">Felicidades: Saludamos a los ganadores del Sorteo Navideño</h2>
             </div>
           </div>
-          <ul class="polaroid-grid">
+          <div class="carousel" data-carousel>
+            <ul class="carousel-track" data-carousel-track>
 <li class="polaroid"><figure><button type="button" class="polaroid-open"><img src="assets/ganadores/ganador-01.jpg" alt="Tres personas sosteniendo la caja de un triscooter Scoop frente a un fondo navideño" width="1920" height="1080" loading="lazy"></button><figcaption>Sorteo Navideño 2026</figcaption></figure></li>
 <li class="polaroid"><figure><button type="button" class="polaroid-open"><img src="assets/ganadores/ganador-02.jpg" alt="Ganador del sorteo sosteniendo un regalo envuelto junto a compañeros del SATCAS IRTP" width="1920" height="1080" loading="lazy"></button><figcaption>Sorteo Navideño 2026</figcaption></figure></li>
 <li class="polaroid"><figure><button type="button" class="polaroid-open"><img src="assets/ganadores/ganador-03.jpg" alt="Grupo de tres personas con un regalo navideño frente a globos y cortinas festivas" width="1920" height="1080" loading="lazy"></button><figcaption>Sorteo Navideño 2026</figcaption></figure></li>
@@ -67,7 +68,18 @@
 <li class="polaroid"><figure><button type="button" class="polaroid-open"><img src="assets/ganadores/ganador-09.jpg" alt="Ganadores del sorteo junto a una parrilla de madera envuelta en plástico" width="1920" height="1080" loading="lazy"></button><figcaption>Sorteo Navideño 2026</figcaption></figure></li>
 <li class="polaroid"><figure><button type="button" class="polaroid-open"><img src="assets/ganadores/ganador-10.jpg" alt="Ganador del sorteo sosteniendo una canasta navideña de Oster" width="1920" height="1080" loading="lazy"></button><figcaption>Sorteo Navideño 2026</figcaption></figure></li>
 <li class="polaroid"><figure><button type="button" class="polaroid-open"><img src="assets/ganadores/ganador-11.jpg" alt="Ganadora del sorteo con su número junto a una caja de refrigeradora" width="1920" height="1080" loading="lazy"></button><figcaption>Sorteo Navideño 2026</figcaption></figure></li>
-          </ul>
+            </ul>
+            <div class="carousel-controls">
+              <button type="button" class="carousel-nav" data-carousel-prev aria-label="Ver foto anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+              </button>
+              <p class="carousel-status"><span data-carousel-current>1</span> / <span data-carousel-total></span></p>
+              <button type="button" class="carousel-nav" data-carousel-next aria-label="Ver foto siguiente">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <p class="carousel-hint">Haz clic o toca una foto para ampliarla</p>
+          </div>
         </div>
       </section>
 
@@ -175,6 +187,7 @@
 </dialog>
 <script src="js/navegacion.js" defer></script>
 <script src="js/visor-fotos.js" defer></script>
+<script src="js/carrusel-ganadores.js" defer></script>
 </body>
 </html>
 
