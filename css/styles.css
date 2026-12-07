@@ -28,6 +28,18 @@
     .invite-frame{position:relative;background:#202b3d;border-radius:var(--round);overflow:hidden;box-shadow:0 22px 60px rgba(52,58,64,.13)}
     .invite-frame img{display:block;width:100%;height:auto;aspect-ratio:3/1;object-fit:cover;object-position:center}
 
+.winners-list{padding:94px 0;background:var(--paper);border-bottom:1px solid var(--line)}
+.winners-list .section-top{flex-wrap:wrap;align-items:flex-end}
+.winners-table-wrap{border:1px solid var(--line);border-radius:var(--round);background:#fff;overflow:hidden}
+.winners-table{width:100%;border-collapse:collapse;font-size:14px}
+.winners-table th{padding:16px 22px;text-align:left;background:var(--paper);border-bottom:1px solid var(--line);color:var(--red);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.13em}
+.winners-table td{padding:14px 22px;border-bottom:1px solid var(--line);vertical-align:middle;font-weight:600}
+.winners-table tbody tr:last-child td{border-bottom:0}
+.winners-table tbody tr:hover td{background:rgba(229,56,59,.04)}
+.winners-table td:first-child{width:72px;color:var(--muted);font-variant-numeric:tabular-nums}
+.winners-table td:nth-child(3){color:var(--muted)}
+.winner-number{display:inline-block;min-width:64px;padding:5px 12px;border:1px solid rgba(229,56,59,.35);border-radius:999px;color:var(--red);font-size:13px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums;letter-spacing:.08em}
+@media(max-width:640px){.winners-list{padding:68px 0}.winners-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.winners-table,.winners-table tbody{display:block;width:100%}.winners-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:16px 18px;border-bottom:1px solid var(--line)}.winners-table tbody tr:last-child{border-bottom:0}.winners-table td{display:block;padding:0;border:0}.winners-table td:first-child{width:auto;grid-column:1/-1;grid-row:1;font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--red)}.winners-table td:first-child:before{content:'N° '}.winners-table td:nth-child(2){grid-column:1/-1;grid-row:2;font-size:15px;line-height:1.35;color:var(--ink)}.winners-table td:nth-child(3){grid-column:1;grid-row:3;font-size:13px}.winners-table td:nth-child(4){grid-column:2;grid-row:3;justify-self:end}}
 .pavo-delivery{padding:68px 0 76px;background:#fff;border-bottom:1px solid var(--line)}
 .pavo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
 .pavo-card{padding:34px;border:1px solid var(--line);border-radius:var(--round);background:var(--paper)}
