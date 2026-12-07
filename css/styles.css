@@ -13,6 +13,7 @@
     .brand img{width:178px;height:auto;display:block;mix-blend-mode:multiply}
     .brand-copy{font-size:11px;line-height:1.35;color:var(--muted);max-width:155px;border-left:1px solid var(--line);padding-left:14px}
     .nav-links{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:600}
+  .nav-links a,.mobile-nav a{text-transform:uppercase;letter-spacing:.06em}
     .nav-links a:not(.button):hover,.footer a:hover{color:var(--red)}
     .menu-toggle{display:none;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);padding:10px 13px;font-size:12px;font-weight:700;cursor:pointer}
     .mobile-nav{display:none}
