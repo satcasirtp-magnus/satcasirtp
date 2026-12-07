@@ -99,6 +99,11 @@
     @media(max-width:380px){.wrap{width:calc(100% - 24px)}.brand img{width:112px}.menu-toggle{padding:9px 10px;font-size:11px}.hero{padding-top:34px}.hero h1{font-size:35px}.doc-card{grid-template-columns:1fr}.doc-preview{height:120px}.doc-actions{flex-direction:column;align-items:stretch}.doc-actions .button{width:100%}.footer-links{gap:18px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
     @media(max-width:640px){.invite-frame img{aspect-ratio:3/4}}
+.vales-gallery{padding:68px 0 76px;background:var(--paper);border-bottom:1px solid var(--line)}
+.vales-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.vales-grid img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid var(--line);border-radius:var(--round);background:var(--white);box-shadow:0 10px 24px rgba(52,58,64,.1)}
+@media(min-width:641px){.vales-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+@media(min-width:1024px){.vales-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}}
 .winners{padding:94px 0 88px;background:#fff;border-bottom:1px solid var(--line)}
 .carousel-track{list-style:none;margin:0;padding:12px 4px 22px;display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
 .carousel-track::-webkit-scrollbar{display:none}
@@ -120,6 +125,8 @@
 .carousel-hint{margin:14px 0 0;text-align:center;font-size:12px;font-weight:600;color:var(--muted)}
 .polaroid-open{display:block;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;cursor:zoom-in;border-radius:2px}
 .polaroid-open:focus-visible{outline:3px solid rgba(229,56,59,.35);outline-offset:4px}
+.vales-open{display:block;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;cursor:zoom-in;border-radius:var(--round)}
+.vales-open:focus-visible{outline:3px solid rgba(229,56,59,.35);outline-offset:4px}
 .photo-viewer{width:min(1100px,calc(100% - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:0;border:0;background:transparent;color:var(--ink)}
 .photo-viewer::backdrop{background:rgba(52,58,64,.88);backdrop-filter:blur(4px)}
 .photo-viewer[open]{animation:viewer-in .4s var(--ease)}

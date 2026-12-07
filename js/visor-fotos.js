@@ -1,5 +1,5 @@
 (() => {
-  const triggers = [...document.querySelectorAll('.polaroid-open')];
+  const triggers = [...document.querySelectorAll('.polaroid-open, .vales-open')];
   const viewer = document.getElementById('photo-viewer');
   if (!triggers.length || !viewer || typeof viewer.showModal !== 'function') return;
 
@@ -15,7 +15,8 @@
     const thumbnail = trigger.querySelector('img');
     viewerImage.src = thumbnail.getAttribute('src');
     viewerImage.alt = thumbnail.alt;
-    viewerCaption.textContent = trigger.closest('.polaroid').querySelector('figcaption').textContent;
+    viewerImage.style.aspectRatio = `${thumbnail.getAttribute('width')} / ${thumbnail.getAttribute('height')}`;
+    viewerCaption.textContent = trigger.dataset.caption || trigger.closest('.polaroid').querySelector('figcaption').textContent;
     viewerCount.textContent = `${currentIndex + 1} / ${triggers.length}`;
   };
 
